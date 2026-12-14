@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "id": "s_20261214_221314_0dd609",
+  "title": "窗口2",
+  "created_at": "2026-12-14T22:13:14+08:00",
+  "updated_at": "2026-12-14T22:13:47+08:00",
+  "messages": [
+    {
+      "role": "user",
+      "content": "hello",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "assistant",
+      "content": "你好！有什么可以帮你的吗？",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "user",
+      "content": "我是刘越",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "assistant",
+      "content": "你好，刘越！很高兴认识你。有什么需要我帮忙的吗？比如查天气、算数、查资料或记待办，都可以直接说。",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "user",
+      "content": "帮我查一下今天星期几",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "assistant",
+      "content": "2026年12月14日是星期一。",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "user",
+      "content": "quit",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    },
+    {
+      "role": "assistant",
+      "content": "好的，再见！有需要随时找我。",
+      "tool_calls": [],
+      "tool_call_id": null,
+      "name": null,
+      "meta": {}
+    }
+  ],
+  "summary": "",
+  "summary_upto": 0,
+  "turn_count": 4,
+  "todos": [],
+  "todo_next_id": 1
+}
